@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "d75d095682f98409e40a1bab1477f7094427bb63",
+    "author": "Bruno Rodrigues <brodriguesco@protonmail.com>",
+    "time": "2026-12-01T17:30:23Z",
+    "files": 1,
+    "merge": true,
+    "message": "Merge pull request #657 from ropensci/available_dates\n\nUpdate available dates"
+  },
+  "repo": "https://github.com/ropensci/rix",
+  "pkg": "rix",
+  "time": "2026-12-01T17:56:49Z"
+}
