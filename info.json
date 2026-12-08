@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "3ceb20fdee87969919a8ad52000b6dfb186ac09d",
+    "author": "Bruno Rodrigues <brodriguesco@protonmail.com>",
+    "time": "2026-12-08T06:17:29Z",
+    "files": 1,
+    "merge": false,
+    "message": "Update version entry in available_df.csv"
+  },
+  "repo": "https://github.com/ropensci/rix",
+  "pkg": "rix",
+  "time": "2026-12-08T07:54:51Z"
+}
